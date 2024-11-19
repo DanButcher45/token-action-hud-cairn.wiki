@@ -10,7 +10,7 @@ The Monsters included in the Cairn Compendium (Cairn - Actor) is not fully compa
 To fully take advantage of the Token Action HUD for Cairn, you'll need to update recreate the Monsters Database with the correct format.
 
 
-First download the file [monsters.db](https://drive.google.com/file/d/1eEjk2qvZYczJWGF6korgSuL0u8TtldHP/view?usp=drive_link)
+First download the file [monsters.db](https://drive.google.com/file/d/1PiSwc8SvWK5zkBjuhPR0AE0zGnL6lZe2/view?usp=drive_link)
 
 Go into the Cairn System Folder (for Windows it should be located under C:\Users\<your username>\AppData\Local\FoundryVTT\Data\systems\cairn\)
 
